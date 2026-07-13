@@ -1,0 +1,120 @@
+class NeemFaceWash{
+	
+	static double price;
+	static String color;
+	static String brand;
+	static String ageRange;
+	static String components;
+	static String modelName;
+	static String countryOfOrigin;
+	static double weightInkgs;
+	static String dimensions;
+	static int noOfItems;
+	static String unitCount;
+	static int netWeightInGrams;
+	static int netVolumeInMl;
+	static String materialFeature;
+	static String materialType;
+	static String skinType;
+	static String productBenefits;
+	static String ingredients;
+	static String itemForm;
+	static String containerType;
+	static String cleaningAgent;
+	static String skinTone;
+		
+	public static void main(String product[]){
+		
+		price = 195;
+		color = "Green";
+		brand = "Himalaya";
+		ageRange = "Youth, Adult";
+		components = "face Wash 1 unit 150ML";
+		modelName = "Face Wash, 150ml";
+		countryOfOrigin = "India";
+		weightInkgs = 0.15;
+		dimensions = "44 x 76 x 152 Millimeters";
+		noOfItems = 1;
+		unitCount = "150.0 Milliliters";
+		netWeightInGrams = 150;
+		netVolumeInMl = 150;
+		materialFeature = "Dermatologist Tested";
+		materialType = "Soap-free";
+		skinType = "All, Dry";
+		productBenefits = "Acne Prevention, Hydrating, Moisturizing, Oil Control";
+		ingredients = "Neem, Turmeric";
+		itemForm = "Gel";
+		containerType = "Bottle";
+		cleaningAgent = "Facial Cleanser";
+		skinTone	= "All Skin Tones";
+		
+		System.out.println("Price of the face wash is " + price);
+		System.out.println("Color of the face wash is " + color);
+		System.out.println("Brand of the face wash is " + brand);
+		System.out.println("Age range suitable for the product is " + ageRange);
+		System.out.println("Components included are " + components);
+		System.out.println("Model name of the product is " + modelName);
+		System.out.println("Country of origin is " + countryOfOrigin);
+		System.out.println("Weight of the product is " + weightInkgs + " kg");
+		System.out.println("Dimensions of the product are " + dimensions);
+		System.out.println("Number of items included is " + noOfItems);
+		System.out.println("Unit count of the product is " + unitCount);
+		System.out.println("Net weight of the product is " + netWeightInGrams + " grams");
+		System.out.println("Net volume of the product is " + netVolumeInMl);
+		System.out.println("Material feature of the product is " + materialFeature);
+		System.out.println("Material type of the product is " + materialType);
+		System.out.println("Suitable skin type is " + skinType);
+		System.out.println("Product benefits include " + productBenefits);
+		System.out.println("Ingredients used are " + ingredients);
+		System.out.println("Item form is " + itemForm);
+		System.out.println("Container type is " + containerType);
+		System.out.println("Cleaning agent type is " + cleaningAgent);
+		System.out.println("Suitable skin tone is " + skinTone);	
+		
+		price = 179;
+		color = "Green";
+		brand = "NutriGlow";
+		ageRange = "Adult";
+		components = "face Wash 1 unit 150ML";
+		modelName = "Face Wash";
+		countryOfOrigin = "India";
+		dimensions = "14 x 10 x 8 Centimeters";
+		noOfItems = 3;
+		unitCount = "3";
+		netWeightInGrams = 150;
+		netVolumeInMl = 65;
+		materialFeature = "Cruelty Free";
+		materialType = "Paraben Free, Silicone Free, Sulphate Free";
+		skinType = "Oily";
+		productBenefits = "Acne Prevention";
+		ingredients = "Neem and thulasi";
+		itemForm = "Gel";
+		containerType = "Tube";
+		cleaningAgent = "Facial Cleanser";
+		skinTone	= "All Skin Tones";
+		
+		System.out.println("\nThe new product details are");
+		System.out.println("Price of the face wash is " + price);
+		System.out.println("Color of the face wash is " + color);
+		System.out.println("Brand of the face wash is " + brand);
+		System.out.println("Age range suitable for the product is " + ageRange);
+		System.out.println("Components included are " + components);
+		System.out.println("Model name of the product is " + modelName);
+		System.out.println("Country of origin is " + countryOfOrigin);
+		System.out.println("Dimensions of the product are " + dimensions);
+		System.out.println("Number of items included is " + noOfItems);
+		System.out.println("Unit count of the product is " + unitCount);
+		System.out.println("Net weight of the product is " + netWeightInGrams + " grams");
+		System.out.println("Net volume of the product is " + netVolumeInMl);
+		System.out.println("Material feature of the product is " + materialFeature);
+		System.out.println("Material type of the product is " + materialType);
+		System.out.println("Suitable skin type is " + skinType);
+		System.out.println("Product benefits include " + productBenefits);
+		System.out.println("Ingredients used are " + ingredients);
+		System.out.println("Item form is " + itemForm);
+		System.out.println("Container type is " + containerType);
+		System.out.println("Cleaning agent type is " + cleaningAgent);
+		System.out.println("Suitable skin tone is " + skinTone);	
+	}
+
+}

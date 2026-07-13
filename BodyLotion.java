@@ -1,0 +1,142 @@
+class BodyLotion{
+	
+	static double price;
+	static String brand;
+	static String ageRange;
+	static String skinType;
+	static int numberOfItems;
+	static String itemForm;
+	static String targetUse;
+	static String benefits;
+	static String usage;
+	static String countryOfOrigin;
+	static String modelName;
+	static String usesFor;
+	static String skinCareTime;
+	static long modelNumber;
+	static String itemName;
+	static int components ;
+	static String manufacturerInfo;
+	static String asin;
+	static String itemVolume;
+	static String dimensions;
+	static int unitCount;
+	static double weightInKg;
+	static String specialIngredients;
+	static String materialTypeFree;
+	static String materialFeatures;
+	static String scent;
+	
+	public static void main(String product[]){
+		
+		price = 160;
+		brand = "Parachute Advansed";
+		ageRange = "Adult";
+		skinType = "Dry";
+		numberOfItems = 1;
+		itemForm = "Lotion";
+		targetUse = "Whole Body";
+		benefits = "Nourishing, Moisturizing";
+		usage = "Dryness";
+		countryOfOrigin = "India";
+		modelName = "Parachute Advansed Body Lotion Deep Nourish, 400 ml";
+		usesFor = "Dryness";
+		skinCareTime = "Anytime";
+		modelNumber = 706459L;
+		itemName = "Body Care";
+		components = 1;
+		manufacturerInfo = "Marico Limited, India";
+		asin = "B00CBRJ34E";
+		itemVolume = "400 Millilitres";
+		dimensions = "5.6 x 9.4 x 23.6 cm";
+		unitCount = 1;
+		weightInKg = 0.47;
+		specialIngredients = "Coconut oil";
+		materialTypeFree = "Silicone Free, Sulphate Free, Phthalate Free, Artificial Color Free";
+		materialFeatures = "Natural";
+		scent = "Coconut";
+		
+		System.out.println("Price of the body lotion is " + price);
+		System.out.println("Brand of the product is " + brand);
+		System.out.println("Suitable age range is " + ageRange);
+		System.out.println("Suitable skin type is " + skinType);
+		System.out.println("Number of items included is " + numberOfItems);
+		System.out.println("Item form is " + itemForm);
+		System.out.println("Target use is for " + targetUse);
+		System.out.println("Benefits include " + benefits);
+		System.out.println("Usage of the product is for " + usage);
+		System.out.println("Country as labeled is " + countryOfOrigin);
+		System.out.println("Model name is " + modelName);
+		System.out.println("Product is used for " + usesFor);
+		System.out.println("Skin care time is " + skinCareTime);
+		System.out.println("Model number is " + modelNumber);
+		System.out.println("Item name is " + itemName);
+		System.out.println("Included components are " + components);
+		System.out.println("Manufacturer information is " + manufacturerInfo);
+		System.out.println("ASIN of the product is " + asin);
+		System.out.println("Item volume is " + itemVolume);
+		System.out.println("Item dimensions are " + dimensions);
+		System.out.println("Unit count is " + unitCount);
+		System.out.println("Item weight is " + weightInKg + " kg");
+		System.out.println("Special ingredients include " + specialIngredients);
+		System.out.println("Material type free from " + materialTypeFree);
+		System.out.println("Material features are " + materialFeatures);
+		System.out.println("Scent of the product is " + scent);
+		
+		price = 215;
+        brand = "Nivea";
+        ageRange = "All";
+        skinType = "Normal";
+        numberOfItems = 1;
+        itemForm = "Cream";
+        targetUse = "Body";
+        benefits = "Smoothening";
+        usage = "Hydration";
+        countryOfOrigin	= "India";
+        modelName = "Nivea Soft Cream 200 ml";
+        usesFor = "Moisturizing";
+        skinCareTime = "Anytime";
+        modelNumber = 857380981539L;
+        itemName = "Aloe Protection Spf 15 Body Lotion";
+		components = 1;
+        manufacturerInfo = "Beiersdorf Manufacturing Gujarat, NIVEA INDIA PVT LTD, SM-9/1, SANAND II,IND. ESTATE,VILL.BOL,SANAND,AHMEDABAD; Phone: 022 6248 7999";
+        asin = "B085LZHD82";
+        itemVolume = "200 ml";
+        dimensions = "6.4 x 4.1 x 19.4 cm";
+        unitCount = 1;
+        weightInKg = 0.2;
+        specialIngredients = "Aloe Vera";
+        materialTypeFree = "Artificial Colour Free";
+        materialFeatures = "Natural";
+		
+		System.out.println("\nThe new product details are");
+		System.out.println("Price of the body lotion is " + price);
+		System.out.println("Brand of the product is " + brand);
+		System.out.println("Suitable age range is " + ageRange);
+		System.out.println("Suitable skin type is " + skinType);
+		System.out.println("Number of items included is " + numberOfItems);
+		System.out.println("Item form is " + itemForm);
+		System.out.println("Target use is for " + targetUse);
+		System.out.println("Benefits include " + benefits);
+		System.out.println("Usage of the product is for " + usage);
+		System.out.println("Country as labeled is " + countryOfOrigin);
+		System.out.println("Model name is " + modelName);
+		System.out.println("Product is used for " + usesFor);
+		System.out.println("Skin care time is " + skinCareTime);
+		System.out.println("Model number is " + modelNumber);
+		System.out.println("Item name is " + itemName);
+		System.out.println("Included components are " + components);
+		System.out.println("Manufacturer information is " + manufacturerInfo);
+		System.out.println("ASIN of the product is " + asin);
+		System.out.println("Item volume is " + itemVolume);
+		System.out.println("Item dimensions are " + dimensions);
+		System.out.println("Unit count is " + unitCount);
+		System.out.println("Item weight is " + weightInKg + " kg");
+		System.out.println("Special ingredients include " + specialIngredients);
+		System.out.println("Material type free from " + materialTypeFree);
+		System.out.println("Material features are " + materialFeatures);
+		
+		
+	}
+
+}
